@@ -10,14 +10,20 @@ package com.lasalle.inmobiliaria;
  */
 public class Inmueble {
     
+    private int identificadorInmobiliario;
     private String direccion;
     private double area;
-    private double precio;
+    private double valorCompra;
     
-    public Inmueble(String direccion, double area, double precio){
+    public Inmueble(int identificadorInmobiliario,String direccion, double area, double valorcompra){
+        this.identificadorInmobiliario=identificadorInmobiliario;
         this.direccion=direccion;
         this.area=area;
-        this.precio=precio;
+        this.valorCompra=valorcompra;
+        
+    }
+    public int getIdentificadorInmobiliario(){
+        return identificadorInmobiliario;
     }
     
     public String getDireccion() {
@@ -28,8 +34,12 @@ public class Inmueble {
         return area;
     }
     
-    public double getPrecio() {
-        return precio;  
+    public double getValorCompra() {
+        return valorCompra;  
+    }
+    
+    public void setIdentificadorInmobiliario(int identificadorInmobiliario){
+        this.identificadorInmobiliario=identificadorInmobiliario;
     }
     
     public void setDireccion(String direccion){
@@ -40,8 +50,8 @@ public class Inmueble {
         this.area=area;
     }
     
-    public void setPrecio(double precio){
-        this.precio=precio;
+    public void setValorCompra(double valorCompra){
+        this.valorCompra=valorCompra;
     }
     
 }
