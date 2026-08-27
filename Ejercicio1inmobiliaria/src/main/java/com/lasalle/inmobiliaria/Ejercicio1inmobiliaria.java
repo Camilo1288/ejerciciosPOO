@@ -27,20 +27,28 @@ public class Ejercicio1inmobiliaria {
                 1200.0
         );
 
-        // Crear una casa urbana
-        CasaUrbana casaUrbana = new CasaUrbana(
-                2,
-                "Calle 80 # 20-30",
-                150.0,
-                500000000,
-                4,
-                3,
-                2,
-                true,
-                350000,
-                true
+        // Crear una casa en conjunto cerrado
+        CasaConjuntoCerrado casaUrbana = new CasaConjuntoCerrado(
+        2,
+        "Calle 80 # 20-30",
+        150.0,
+        500000000,
+        4,
+        3,
+        2,
+        350000,
+        true
         );
-
+        // Crear una casa independiente
+        CasaIndependiente casaIndependiente = new CasaIndependiente(
+        7,
+        "Carrera 50 # 30-40",
+        140.0,
+        420000000,
+        3,
+        2,
+        2
+        );
         // Crear un apartaestudio
         ApartaEstudio apartaEstudio = new ApartaEstudio(
                 3,
@@ -85,6 +93,7 @@ public class Ejercicio1inmobiliaria {
         // Agregar todos los objetos a la lista
         inmuebles.add(casaRural);
         inmuebles.add(casaUrbana);
+inmuebles.add(casaIndependiente);
         inmuebles.add(apartaEstudio);
         inmuebles.add(apartamentoFamiliar);
         inmuebles.add(localComercial);
